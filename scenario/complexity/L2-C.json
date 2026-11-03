@@ -1,0 +1,104 @@
+{
+  "scenario_id": "complexity_L2_C",
+  "seed": 6202,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "heal_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "medium",
+      "position": [
+        760,
+        320
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "small",
+      "position": [
+        820,
+        520
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "injured",
+      "position": [
+        360,
+        140
+      ],
+      "hp": 25
+    },
+    {
+      "id": "villager_02",
+      "state": "injured",
+      "position": [
+        560,
+        560
+      ],
+      "hp": 40
+    },
+    {
+      "id": "villager_03",
+      "state": "injured",
+      "position": [
+        620,
+        120
+      ],
+      "hp": 55
+    }
+  ],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L2-C",
+    "scenario": "L2",
+    "level": 2,
+    "category": "complexity",
+    "title": "Moderado",
+    "conditions": "multiplos objetivos, poucas dependencias",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

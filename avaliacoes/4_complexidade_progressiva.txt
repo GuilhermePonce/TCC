@@ -1,0 +1,52 @@
+COMPLEXIDADE PROGRESSIVA (cinco niveis de dificuldade)
+Cada nivel: 3 cenarios fixos x 10 repeticoes com seed variada por IA. Niveis 3 a 5 usam os mesmos mapas encadeados.
+Indicador principal: Q = taxa de conclusao dos objetivos (%). Secundarios: custo das acoes (energia + mana) e tempo para concluir (s, so vitorias).
+Degradacao: Delta Q = Q(nivel 5) - Q(nivel 1); quanto menor a perda, maior a robustez ao aumento da dificuldade.
+  Nivel 1 - Simples (um objetivo, recursos suficientes)
+  Nivel 2 - Moderado (multiplos objetivos, poucas dependencias)
+  Nivel 3 - Encadeado (obstaculos, jaulas e sequencias obrigatorias)
+  Nivel 4 - Restrito (dependencias e escassez de recursos)
+  Nivel 5 - Dinamico (dependencias, recursos escassos e eventos inesperados)
+
+FSM:
+  Nivel 1: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 66.00 +- 22.83, tempo para concluir 6.14 +- 0.52 s
+  Nivel 2: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 192.00 +- 27.74, tempo para concluir 15.03 +- 7.91 s
+  Nivel 3: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 174.40 +- 42.54, tempo para concluir 12.88 +- 2.33 s
+  Nivel 4: Q 97.33 +- 10.15 %, sucesso 28/30, custo das acoes 188.80 +- 49.80, tempo para concluir 32.43 +- 13.23 s
+  Nivel 5: Q 55.33 +- 42.46 %, sucesso 11/30, custo das acoes 238.60 +- 79.52, tempo para concluir 40.83 +- 6.22 s
+  Degradacao: Delta Q = -44.7 p.p. (por nivel: 1->2 +0.0, 2->3 +0.0, 3->4 -2.7, 4->5 -42.0); Delta custo = +172.6; Delta tempo = +34.69 s
+
+BT:
+  Nivel 1: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 66.00 +- 22.83, tempo para concluir 6.14 +- 0.52 s
+  Nivel 2: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 193.80 +- 25.80, tempo para concluir 14.74 +- 8.19 s
+  Nivel 3: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 174.40 +- 42.54, tempo para concluir 12.88 +- 2.33 s
+  Nivel 4: Q 97.33 +- 10.15 %, sucesso 28/30, custo das acoes 190.00 +- 50.21, tempo para concluir 32.96 +- 13.22 s
+  Nivel 5: Q 51.11 +- 44.85 %, sucesso 11/30, custo das acoes 225.40 +- 83.74, tempo para concluir 40.83 +- 6.22 s
+  Degradacao: Delta Q = -48.9 p.p. (por nivel: 1->2 +0.0, 2->3 +0.0, 3->4 -2.7, 4->5 -46.2); Delta custo = +159.4; Delta tempo = +34.69 s
+
+GOAP:
+  Nivel 1: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 66.00 +- 22.83, tempo para concluir 6.14 +- 0.52 s
+  Nivel 2: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 191.40 +- 26.99, tempo para concluir 14.43 +- 7.07 s
+  Nivel 3: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 180.60 +- 48.80, tempo para concluir 12.97 +- 2.47 s
+  Nivel 4: Q 98.00 +- 6.10 %, sucesso 27/30, custo das acoes 192.00 +- 56.55, tempo para concluir 29.67 +- 12.20 s
+  Nivel 5: Q 85.11 +- 30.26 %, sucesso 23/30, custo das acoes 267.40 +- 60.47, tempo para concluir 42.54 +- 6.90 s
+  Degradacao: Delta Q = -14.9 p.p. (por nivel: 1->2 +0.0, 2->3 +0.0, 3->4 -2.0, 4->5 -12.9); Delta custo = +201.4; Delta tempo = +36.39 s
+
+PAL2V:
+  Nivel 1: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 66.00 +- 22.83, tempo para concluir 6.14 +- 0.52 s
+  Nivel 2: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 192.80 +- 27.28, tempo para concluir 15.00 +- 7.96 s
+  Nivel 3: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 177.60 +- 46.09, tempo para concluir 12.82 +- 3.42 s
+  Nivel 4: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 184.60 +- 47.78, tempo para concluir 28.03 +- 9.05 s
+  Nivel 5: Q 68.89 +- 37.69 %, sucesso 15/30, custo das acoes 264.60 +- 72.83, tempo para concluir 37.59 +- 8.03 s
+  Degradacao: Delta Q = -31.1 p.p. (por nivel: 1->2 +0.0, 2->3 +0.0, 3->4 +0.0, 4->5 -31.1); Delta custo = +198.6; Delta tempo = +31.45 s
+
+PAL2V_NO_PAN:
+  Nivel 1: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 66.00 +- 22.83, tempo para concluir 6.14 +- 0.52 s
+  Nivel 2: Q 66.67 +- 23.97 %, sucesso 10/30, custo das acoes 176.80 +- 19.66, tempo para concluir 7.55 +- 0.37 s
+  Nivel 3: Q 100.00 +- 0.00 %, sucesso 30/30, custo das acoes 177.80 +- 46.19, tempo para concluir 12.89 +- 3.50 s
+  Nivel 4: Q 98.00 +- 6.10 %, sucesso 27/30, custo das acoes 186.60 +- 49.11, tempo para concluir 30.76 +- 11.49 s
+  Nivel 5: Q 70.22 +- 37.70 %, sucesso 15/30, custo das acoes 263.60 +- 67.77, tempo para concluir 37.44 +- 9.27 s
+  Degradacao: Delta Q = -29.8 p.p. (por nivel: 1->2 -33.3, 2->3 +33.3, 3->4 -2.0, 4->5 -27.8); Delta custo = +197.6; Delta tempo = +31.30 s
+
+Observacao: aumentar a dificuldade do cenario nao e o mesmo que aumentar a complexidade estrutural do codigo;
+a manutencao e a expansao das regras sao medidas a parte na comparacao estrutural (2_comparacao_estrutural.txt).

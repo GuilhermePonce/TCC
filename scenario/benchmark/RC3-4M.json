@@ -1,0 +1,97 @@
+{
+  "scenario_id": "bench_RC3_4M",
+  "seed": 3301,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "medium",
+      "position": [
+        720,
+        180
+      ],
+      "hp": 250,
+      "max_hp": 250
+    },
+    {
+      "id": "enemy_02",
+      "size": "medium",
+      "position": [
+        800,
+        273
+      ],
+      "hp": 250,
+      "max_hp": 250
+    },
+    {
+      "id": "enemy_03",
+      "size": "medium",
+      "position": [
+        720,
+        366
+      ],
+      "hp": 250,
+      "max_hp": 250
+    },
+    {
+      "id": "enemy_04",
+      "size": "medium",
+      "position": [
+        800,
+        460
+      ],
+      "hp": 250,
+      "max_hp": 250
+    }
+  ],
+  "villagers": [],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "RC3-4M",
+    "scenario": "RC3",
+    "category": "reactive_control",
+    "title": "Resistencia contra oponente superior",
+    "metric": "time_survived",
+    "timeout": 60.0
+  }
+}

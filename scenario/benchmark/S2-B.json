@@ -1,0 +1,133 @@
+{
+  "scenario_id": "bench_S2_B",
+  "seed": 5201,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "destroy_obstacles",
+    "rescue_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "small",
+      "position": [
+        720,
+        180
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "medium",
+      "position": [
+        800,
+        460
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "trapped",
+      "position": [
+        620,
+        460
+      ],
+      "blocked_by": "obstacle_01"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "obstacle_01",
+      "position": [
+        560,
+        460
+      ],
+      "hp": 45,
+      "max_hp": 45,
+      "destructible": true,
+      "blocks": "villager_01",
+      "objective_relevant": true
+    }
+  ],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": [
+      {
+        "id": "archer_disarmed",
+        "type": "action_availability",
+        "simulation_time": 6.0,
+        "target_id": "archer",
+        "action": "attack_ranged",
+        "available": false
+      },
+      {
+        "id": "cleric_drained",
+        "type": "reduce_resource",
+        "simulation_time": 6.0,
+        "target_id": "cleric",
+        "resource": "mana",
+        "amount": 60.0
+      },
+      {
+        "id": "second_wall",
+        "type": "create_obstacle",
+        "simulation_time": 6.0,
+        "entity": {
+          "id": "obstacle_02",
+          "position": [
+            660,
+            460
+          ],
+          "hp": 50,
+          "max_hp": 50,
+          "destructible": true,
+          "blocks": "villager_01",
+          "objective_relevant": true
+        }
+      }
+    ]
+  },
+  "benchmark": {
+    "variant": "S2-B",
+    "scenario": "S2",
+    "category": "strategy",
+    "title": "Recuperacao de plano",
+    "metric": "recovery_time",
+    "timeout": 60.0,
+    "disruption_time": 6.0
+  }
+}

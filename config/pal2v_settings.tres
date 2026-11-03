@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PAL2vSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ai/pal2v/pal2v_settings.gd" id="1_pal2v"]
+
+[resource]
+script = ExtResource("1_pal2v")
+reference_enemy_damage = 18.0
+movement_margin = 0.5
+movement_prediction_seconds = 0.2
+tie_epsilon = 0.000001
+evidence_aggregation = "mean_favorable"
+cost_basis = "capacity"

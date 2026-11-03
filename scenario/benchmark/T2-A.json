@@ -1,0 +1,90 @@
+{
+  "scenario_id": "bench_T2_A",
+  "seed": 4200,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "interact_cages",
+    "rescue_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "caged",
+      "position": [
+        650,
+        340
+      ],
+      "cage_id": "cage_01"
+    }
+  ],
+  "obstacles": [],
+  "cages": [
+    {
+      "id": "cage_01",
+      "position": [
+        650,
+        340
+      ],
+      "locked": true,
+      "villager_id": "villager_01",
+      "objective_relevant": true,
+      "requires_key": true,
+      "break_hp": 110
+    }
+  ],
+  "chests": [
+    {
+      "id": "chest_cage_01",
+      "position": [
+        430,
+        160
+      ],
+      "cage_id": "cage_01"
+    }
+  ],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "T2-A",
+    "scenario": "T2",
+    "category": "tactics",
+    "title": "Chave ou arrombar",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

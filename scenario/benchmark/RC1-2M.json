@@ -1,0 +1,73 @@
+{
+  "scenario_id": "bench_RC1_2M",
+  "seed": 3101,
+  "map_size": [
+	960,
+	640
+  ],
+  "objectives": [
+    "defeat_enemies"
+  ],
+  "agents": [
+	{
+	  "id": "warrior",
+	  "role": "warrior",
+	  "position": [
+		150,
+		260
+	  ]
+	},
+	{
+	  "id": "archer",
+	  "role": "archer",
+	  "position": [
+		130,
+		340
+	  ]
+	},
+	{
+	  "id": "cleric",
+	  "role": "cleric",
+	  "position": [
+		150,
+		420
+	  ]
+	}
+  ],
+  "enemies": [
+	{
+	  "id": "enemy_01",
+	  "size": "medium",
+	  "position": [
+		720,
+		180
+	  ]
+	},
+	{
+	  "id": "enemy_02",
+	  "size": "medium",
+	  "position": [
+		800,
+		460
+	  ]
+	}
+  ],
+  "villagers": [],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+	"noise_level": 0.0,
+	"contradiction_level": 0.0,
+	"reference_best_cost": null,
+	"perturbations": []
+  },
+  "benchmark": {
+	"variant": "RC1-2M",
+	"scenario": "RC1",
+	"category": "reactive_control",
+	"title": "Combate direto",
+	"metric": "survivors_life",
+	"timeout": 60.0
+  }
+}

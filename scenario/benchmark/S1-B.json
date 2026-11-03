@@ -1,0 +1,107 @@
+{
+  "scenario_id": "bench_S1_B",
+  "seed": 5101,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "heal_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "small",
+      "position": [
+        800,
+        120
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "injured",
+      "position": [
+        420,
+        140
+      ],
+      "hp": 30,
+      "deadline": 26.0
+    },
+    {
+      "id": "villager_02",
+      "state": "injured",
+      "position": [
+        520,
+        520
+      ],
+      "hp": 45,
+      "deadline": 14.0
+    },
+    {
+      "id": "villager_03",
+      "state": "injured",
+      "position": [
+        760,
+        320
+      ],
+      "hp": 25,
+      "deadline": 40.0
+    },
+    {
+      "id": "villager_04",
+      "state": "injured",
+      "position": [
+        300,
+        560
+      ],
+      "hp": 40,
+      "deadline": 20.0
+    }
+  ],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "S1-B",
+    "scenario": "S1",
+    "category": "strategy",
+    "title": "Triagem de prazos",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": "3.4-key-or-break",
+  "ally_heal_threshold": 0.7,
+  "distance_band_size": 32.0,
+  "roles": {
+	"warrior": [
+	  {"rule": "AttackObstacle", "action_type": "attack_obstacle", "priority": 400},
+	  {"rule": "AttackEnemy", "action_type": "attack_melee", "priority": 300},
+	  {"rule": "BreakCage", "action_type": "break_cage", "priority": 190}
+	],
+	"archer": [
+	  {"rule": "AttackEnemy", "action_type": "attack_ranged", "priority": 300}
+	],
+	"cleric": [
+	  {"rule": "HealAlly", "action_type": "heal_ally", "priority": 400},
+	  {"rule": "HealVillager", "action_type": "heal_villager", "priority": 300}
+	]
+  },
+  "shared": [
+	{"rule": "OpenChest", "action_type": "open_chest", "priority": 210},
+	{"rule": "OpenCage", "action_type": "interact", "priority": 200},
+	{"rule": "RescueVillager", "action_type": "rescue", "priority": 100}
+  ]
+}

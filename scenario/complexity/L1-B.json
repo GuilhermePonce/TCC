@@ -1,0 +1,68 @@
+{
+  "scenario_id": "complexity_L1_B",
+  "seed": 6101,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "heal_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "injured",
+      "position": [
+        520,
+        360
+      ],
+      "hp": 30
+    }
+  ],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L1-B",
+    "scenario": "L1",
+    "level": 1,
+    "category": "complexity",
+    "title": "Simples",
+    "conditions": "um objetivo, recursos suficientes",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

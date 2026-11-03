@@ -1,0 +1,83 @@
+{
+  "scenario_id": "bench_RC2_1L2S",
+  "seed": 3201,
+  "map_size": [
+	960,
+	640
+  ],
+  "objectives": [
+    "defeat_enemies"
+  ],
+  "agents": [
+	{
+	  "id": "warrior",
+	  "role": "warrior",
+	  "position": [
+		150,
+		260
+	  ],
+	  "hp": 50
+	},
+	{
+	  "id": "archer",
+	  "role": "archer",
+	  "position": [
+		130,
+		340
+	  ],
+	  "hp": 36
+	},
+	{
+	  "id": "cleric",
+	  "role": "cleric",
+	  "position": [
+		150,
+		420
+	  ]
+	}
+  ],
+  "enemies": [
+	{
+	  "id": "enemy_01",
+	  "size": "large",
+	  "position": [
+		720,
+		180
+	  ]
+	},
+	{
+	  "id": "enemy_02",
+	  "size": "small",
+	  "position": [
+		800,
+		320
+	  ]
+	},
+	{
+	  "id": "enemy_03",
+	  "size": "small",
+	  "position": [
+		720,
+		460
+	  ]
+	}
+  ],
+  "villagers": [],
+  "obstacles": [],
+  "cages": [],
+  "events": [],
+  "experiment": {
+	"noise_level": 0.0,
+	"contradiction_level": 0.0,
+	"reference_best_cost": null,
+	"perturbations": []
+  },
+  "benchmark": {
+	"variant": "RC2-1L2S",
+	"scenario": "RC2",
+	"category": "reactive_control",
+	"title": "Combate com aliados feridos",
+	"metric": "survivors_life",
+	"timeout": 60.0
+  }
+}

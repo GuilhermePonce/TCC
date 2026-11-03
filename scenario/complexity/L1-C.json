@@ -1,0 +1,70 @@
+{
+  "scenario_id": "complexity_L1_C",
+  "seed": 6102,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "destroy_obstacles"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [],
+  "villagers": [],
+  "obstacles": [
+    {
+      "id": "obstacle_01",
+      "position": [
+        560,
+        300
+      ],
+      "hp": 60,
+      "max_hp": 60,
+      "destructible": true,
+      "objective_relevant": true
+    }
+  ],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L1-C",
+    "scenario": "L1",
+    "level": 1,
+    "category": "complexity",
+    "title": "Simples",
+    "conditions": "um objetivo, recursos suficientes",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

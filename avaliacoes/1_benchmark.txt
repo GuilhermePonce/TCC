@@ -1,0 +1,149 @@
+BENCHMARK POR CENARIO (Uriarte e Ontanon, 2015, adaptado)
+Cada valor: media +- desvio padrao de 10 repeticoes com seed variada, e sucessos no cenario.
+Valores maiores sao sempre melhores. Em metricas [-1,1], negativo = a IA nao cumpriu o cenario.
+
+FSM:
+  Controle reativo
+    RC1-1L    +0.4624 +- 0.0191  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-1L3S  +0.3856 +- 0.0958  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-2M    +0.4445 +- 0.0115  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-3S    +0.4062 +- 0.0110  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-1L2S  +0.6399 +- 0.0418  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-2M    +0.5512 +- 0.0163  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC3-2L    +0.7421 +- 0.2726  (4/10 sucessos)  tempo sobrevivido [0,1]
+    RC3-4M    +0.7976 +- 0.2727  (4/10 sucessos)  tempo sobrevivido [0,1]
+  Tatica
+    T1-A      +0.8728 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T1-B      +0.7688 +- 0.0026  (10/10 sucessos)  tempo necessario [0,1]
+    T2-A      +0.8881 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    T2-B      +0.8671 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T2-C      +0.7731 +- 0.0025  (10/10 sucessos)  tempo necessario [0,1]
+    T3-A      +0.7464 +- 0.0019  (10/10 sucessos)  tempo necessario [0,1]
+  Estrategia
+    S1-A      +0.5814 +- 0.0017  (10/10 sucessos)  tempo necessario [0,1]
+    S1-B      +0.4148 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    S2-A      +0.9385 +- 0.0000  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S2-B      +0.8132 +- 0.0019  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S3-A      +0.8667 +- 0.1721  (10/10 sucessos)  unidades perdidas [-1,1]
+    S3-B      +0.9333 +- 0.1405  (10/10 sucessos)  unidades perdidas [-1,1]
+  Sucesso total: 188/200 (94.0%)
+  Equivalencia de comportamento com as demais (mesmo resultado e pontuacao, Iovino et al., 2024): BT 89.0%, GOAP 72.0%, PAL2V 55.0%, PAL2V_NO_PAN 54.5%
+
+BT:
+  Controle reativo
+    RC1-1L    +0.4624 +- 0.0191  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-1L3S  +0.3870 +- 0.0956  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-2M    +0.4445 +- 0.0115  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-3S    +0.4062 +- 0.0110  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-1L2S  +0.5807 +- 0.0419  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-2M    +0.5512 +- 0.0163  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC3-2L    +0.7387 +- 0.2767  (4/10 sucessos)  tempo sobrevivido [0,1]
+    RC3-4M    +0.8214 +- 0.2509  (4/10 sucessos)  tempo sobrevivido [0,1]
+  Tatica
+    T1-A      +0.8728 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T1-B      +0.7688 +- 0.0026  (10/10 sucessos)  tempo necessario [0,1]
+    T2-A      +0.8881 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    T2-B      +0.8671 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T2-C      +0.7731 +- 0.0025  (10/10 sucessos)  tempo necessario [0,1]
+    T3-A      +0.7464 +- 0.0019  (10/10 sucessos)  tempo necessario [0,1]
+  Estrategia
+    S1-A      +0.5814 +- 0.0017  (10/10 sucessos)  tempo necessario [0,1]
+    S1-B      +0.4148 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    S2-A      +0.9385 +- 0.0000  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S2-B      +0.8132 +- 0.0019  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S3-A      +0.9000 +- 0.1610  (10/10 sucessos)  unidades perdidas [-1,1]
+    S3-B      +0.9000 +- 0.1610  (10/10 sucessos)  unidades perdidas [-1,1]
+  Sucesso total: 188/200 (94.0%)
+  Equivalencia de comportamento com as demais (mesmo resultado e pontuacao, Iovino et al., 2024): FSM 89.0%, GOAP 73.0%, PAL2V 55.5%, PAL2V_NO_PAN 55.0%
+
+GOAP:
+  Controle reativo
+    RC1-1L    +0.4624 +- 0.0191  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-1L3S  +0.4377 +- 0.0717  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-2M    +0.4445 +- 0.0115  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-3S    +0.4062 +- 0.0110  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-1L2S  +0.5716 +- 0.0275  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-2M    +0.5512 +- 0.0163  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC3-2L    +0.7387 +- 0.2767  (4/10 sucessos)  tempo sobrevivido [0,1]
+    RC3-4M    +0.8604 +- 0.2294  (4/10 sucessos)  tempo sobrevivido [0,1]
+  Tatica
+    T1-A      +0.8728 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T1-B      +0.7688 +- 0.0026  (10/10 sucessos)  tempo necessario [0,1]
+    T2-A      +0.8881 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    T2-B      +0.8671 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T2-C      +0.7758 +- 0.0019  (10/10 sucessos)  tempo necessario [0,1]
+    T3-A      +0.7438 +- 0.0156  (10/10 sucessos)  tempo necessario [0,1]
+  Estrategia
+    S1-A      +0.5814 +- 0.0017  (10/10 sucessos)  tempo necessario [0,1]
+    S1-B      +0.4148 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    S2-A      +0.9385 +- 0.0000  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S2-B      +0.7749 +- 0.0019  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S3-A      +0.9333 +- 0.1405  (10/10 sucessos)  unidades perdidas [-1,1]
+    S3-B      +0.9333 +- 0.1405  (10/10 sucessos)  unidades perdidas [-1,1]
+  Sucesso total: 188/200 (94.0%)
+  Equivalencia de comportamento com as demais (mesmo resultado e pontuacao, Iovino et al., 2024): FSM 72.0%, BT 73.0%, PAL2V 57.0%, PAL2V_NO_PAN 57.0%
+
+PAL2V:
+  Controle reativo
+    RC1-1L    +0.4624 +- 0.0191  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-1L3S  +0.4650 +- 0.0549  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-2M    +0.4402 +- 0.0143  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-3S    +0.4033 +- 0.0157  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-1L2S  +0.6235 +- 0.0223  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-2M    +0.5498 +- 0.0120  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC3-2L    +0.7241 +- 0.2939  (4/10 sucessos)  tempo sobrevivido [0,1]
+    RC3-4M    +0.9213 +- 0.1670  (7/10 sucessos)  tempo sobrevivido [0,1]
+  Tatica
+    T1-A      +0.8728 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T1-B      +0.7688 +- 0.0026  (10/10 sucessos)  tempo necessario [0,1]
+    T2-A      +0.8881 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    T2-B      +0.8271 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T2-C      +0.7668 +- 0.0014  (10/10 sucessos)  tempo necessario [0,1]
+    T3-A      +0.7268 +- 0.0014  (10/10 sucessos)  tempo necessario [0,1]
+  Estrategia
+    S1-A      +0.5814 +- 0.0017  (10/10 sucessos)  tempo necessario [0,1]
+    S1-B      +0.4148 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    S2-A      +0.9385 +- 0.0000  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S2-B      +0.7546 +- 0.0146  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S3-A      +1.0000 +- 0.0000  (10/10 sucessos)  unidades perdidas [-1,1]
+    S3-B      +1.0000 +- 0.0000  (10/10 sucessos)  unidades perdidas [-1,1]
+  Sucesso total: 191/200 (95.5%)
+  Equivalencia de comportamento com as demais (mesmo resultado e pontuacao, Iovino et al., 2024): FSM 55.0%, BT 55.5%, GOAP 57.0%, PAL2V_NO_PAN 89.5%
+
+PAL2V_NO_PAN:
+  Controle reativo
+    RC1-1L    +0.4624 +- 0.0191  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-1L3S  +0.4620 +- 0.0549  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-2M    +0.4402 +- 0.0143  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC1-3S    +0.4033 +- 0.0157  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-1L2S  +0.6188 +- 0.0245  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC2-2M    +0.5498 +- 0.0120  (10/10 sucessos)  vida dos sobreviventes [-1,1]
+    RC3-2L    +0.7751 +- 0.2930  (4/10 sucessos)  tempo sobrevivido [0,1]
+    RC3-4M    +0.9191 +- 0.1712  (7/10 sucessos)  tempo sobrevivido [0,1]
+  Tatica
+    T1-A      +0.8728 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T1-B      +0.7688 +- 0.0026  (10/10 sucessos)  tempo necessario [0,1]
+    T2-A      +0.8881 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    T2-B      +0.8271 +- 0.0016  (10/10 sucessos)  tempo necessario [0,1]
+    T2-C      +0.7668 +- 0.0014  (10/10 sucessos)  tempo necessario [0,1]
+    T3-A      +0.7251 +- 0.0072  (10/10 sucessos)  tempo necessario [0,1]
+  Estrategia
+    S1-A      +0.5814 +- 0.0017  (10/10 sucessos)  tempo necessario [0,1]
+    S1-B      +0.4148 +- 0.0023  (10/10 sucessos)  tempo necessario [0,1]
+    S2-A      +0.9385 +- 0.0000  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S2-B      +0.7592 +- 0.0210  (10/10 sucessos)  tempo de recuperacao [0,1]
+    S3-A      +1.0000 +- 0.0000  (10/10 sucessos)  unidades perdidas [-1,1]
+    S3-B      +1.0000 +- 0.0000  (10/10 sucessos)  unidades perdidas [-1,1]
+  Sucesso total: 191/200 (95.5%)
+  Equivalencia de comportamento com as demais (mesmo resultado e pontuacao, Iovino et al., 2024): FSM 54.5%, BT 55.0%, GOAP 57.0%, PAL2V 89.5%
+
+Cenarios e metricas:
+  RC1 - Combate direto: vida dos sobreviventes [-1,1]
+  RC2 - Combate com aliados feridos: vida dos sobreviventes [-1,1]
+  RC3 - Resistencia contra oponente superior: tempo sobrevivido [0,1]
+  T1 - Resgate atras de obstaculo: tempo necessario [0,1]
+  T2 - Chave ou arrombar: tempo necessario [0,1]
+  T3 - Cadeia longa de tarefas: tempo necessario [0,1]
+  S1 - Triagem de prazos: tempo necessario [0,1]
+  S2 - Recuperacao de plano: tempo de recuperacao [0,1]
+  S3 - Ondas de inimigos: unidades perdidas [-1,1]

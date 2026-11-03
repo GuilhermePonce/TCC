@@ -1,0 +1,110 @@
+{
+  "scenario_id": "complexity_L4_A",
+  "seed": 6400,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "destroy_obstacles",
+    "rescue_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0,
+      "mana": 12.0,
+      "mana_regen": 1.0
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "small",
+      "position": [
+        720,
+        250
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "medium",
+      "position": [
+        780,
+        420
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "trapped",
+      "position": [
+        620,
+        460
+      ],
+      "hp": 24,
+      "rescue_min_hp": 56,
+      "blocked_by": "obstacle_01"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "obstacle_01",
+      "position": [
+        560,
+        460
+      ],
+      "hp": 60,
+      "max_hp": 60,
+      "destructible": true,
+      "blocks": "villager_01",
+      "objective_relevant": true
+    }
+  ],
+  "cages": [],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L4-A",
+    "scenario": "L4",
+    "level": 4,
+    "category": "complexity",
+    "title": "Restrito",
+    "conditions": "dependencias e escassez de recursos",
+    "metric": "time_needed",
+    "timeout": 60.0
+  }
+}

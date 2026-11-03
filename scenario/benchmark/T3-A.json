@@ -1,0 +1,147 @@
+{
+  "scenario_id": "bench_T3_A",
+  "seed": 4300,
+  "map_size": [
+	960,
+	640
+  ],
+  "objectives": [
+	"defeat_enemies",
+	"heal_villagers",
+	"destroy_obstacles",
+	"interact_cages",
+    "rescue_villagers"
+  ],
+  "agents": [
+	{
+	  "id": "warrior",
+	  "role": "warrior",
+	  "position": [
+		150,
+		260
+	  ]
+	},
+	{
+	  "id": "archer",
+	  "role": "archer",
+	  "position": [
+		130,
+		340
+	  ]
+	},
+	{
+	  "id": "cleric",
+	  "role": "cleric",
+	  "position": [
+		150,
+		420
+	  ]
+	}
+  ],
+  "enemies": [
+	{
+	  "id": "guard",
+	  "size": "medium",
+	  "position": [
+		650,
+		260
+	  ]
+	},
+	{
+	  "id": "enemy_02",
+	  "size": "small",
+	  "position": [
+		700,
+		460
+	  ]
+	}
+  ],
+  "villagers": [
+	{
+	  "id": "injured",
+	  "state": "injured",
+	  "position": [
+		380,
+		450
+	  ],
+	  "hp": 52
+	},
+	{
+	  "id": "trapped",
+	  "state": "trapped",
+	  "position": [
+		500,
+		370
+	  ],
+	  "hp": 28,
+	  "rescue_min_hp": 52,
+	  "blocked_by": "rubble"
+	},
+	{
+	  "id": "caged",
+	  "state": "caged",
+	  "position": [
+		640,
+		220
+	  ],
+	  "cage_id": "cage_01",
+	  "hp": 28,
+	  "rescue_min_hp": 52
+	}
+  ],
+  "obstacles": [
+	{
+	  "id": "rubble",
+	  "position": [
+		470,
+		370
+	  ],
+	  "hp": 54,
+	  "max_hp": 54,
+	  "destructible": true,
+	  "objective_relevant": true,
+	  "blocks": "trapped"
+	}
+  ],
+  "cages": [
+	{
+	  "id": "cage_01",
+	  "position": [
+		640,
+		220
+	  ],
+	  "locked": true,
+	  "villager_id": "caged",
+	  "objective_relevant": true,
+	  "requires_key": true,
+	  "break_hp": 110,
+	  "guard_id": "guard"
+	}
+  ],
+  "chests": [
+	{
+	  "id": "chest_cage_01",
+	  "position": [
+		820,
+		420
+	  ],
+	  "cage_id": "cage_01",
+	  "guard_id": "enemy_02"
+	}
+  ],
+  "events": [],
+  "experiment": {
+	"noise_level": 0.0,
+	"contradiction_level": 0.0,
+	"reference_best_cost": null,
+	"perturbations": []
+  },
+  "benchmark": {
+	"variant": "T3-A",
+	"scenario": "T3",
+	"category": "tactics",
+	"title": "Cadeia longa de tarefas",
+	"metric": "time_needed",
+	"timeout": 60.0
+  }
+}

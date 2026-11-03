@@ -1,0 +1,134 @@
+{
+  "scenario_id": "bench_S3_A",
+  "seed": 5300,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enemy_01",
+      "size": "small",
+      "position": [
+        720,
+        180
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "small",
+      "position": [
+        800,
+        460
+      ]
+    }
+  ],
+  "villagers": [],
+  "obstacles": [],
+  "cages": [],
+  "events": [
+    {
+      "time": 10.0,
+      "type": "spawn_enemy",
+      "enemy": {
+        "id": "wave1_01",
+        "size": "medium",
+        "position": [
+          820,
+          160
+        ]
+      }
+    },
+    {
+      "time": 10.0,
+      "type": "spawn_enemy",
+      "enemy": {
+        "id": "wave1_02",
+        "size": "small",
+        "position": [
+          820,
+          320
+        ]
+      }
+    },
+    {
+      "time": 10.0,
+      "type": "spawn_enemy",
+      "enemy": {
+        "id": "wave1_03",
+        "size": "small",
+        "position": [
+          820,
+          480
+        ]
+      }
+    },
+    {
+      "time": 18.0,
+      "type": "spawn_enemy",
+      "enemy": {
+        "id": "wave2_01",
+        "size": "large",
+        "position": [
+          820,
+          160
+        ]
+      }
+    },
+    {
+      "time": 18.0,
+      "type": "spawn_enemy",
+      "enemy": {
+        "id": "wave2_02",
+        "size": "medium",
+        "position": [
+          820,
+          320
+        ]
+      }
+    }
+  ],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "S3-A",
+    "scenario": "S3",
+    "category": "strategy",
+    "title": "Ondas de inimigos",
+    "metric": "units_lost",
+    "timeout": 60.0
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "scenario_id": "complexity_L3_B",
+  "seed": 6301,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "interact_cages",
+    "rescue_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ]
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ]
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "guard",
+      "size": "medium",
+      "position": [
+        680,
+        340
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "small",
+      "position": [
+        470,
+        150
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "villager_01",
+      "state": "caged",
+      "position": [
+        650,
+        340
+      ],
+      "cage_id": "cage_01"
+    }
+  ],
+  "obstacles": [],
+  "cages": [
+    {
+      "id": "cage_01",
+      "position": [
+        650,
+        340
+      ],
+      "locked": true,
+      "villager_id": "villager_01",
+      "objective_relevant": true,
+      "guard_id": "guard",
+      "requires_key": true,
+      "break_hp": 120
+    }
+  ],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L3-B",
+    "scenario": "L3",
+    "level": 3,
+    "category": "complexity",
+    "title": "Encadeado",
+    "conditions": "obstaculos, jaulas e sequencias obrigatorias",
+    "metric": "time_needed",
+    "timeout": 60.0
+  },
+  "chests": [
+    {
+      "id": "chest_cage_01",
+      "position": [
+        430,
+        160
+      ],
+      "cage_id": "cage_01",
+      "guard_id": "enemy_02"
+    }
+  ]
+}

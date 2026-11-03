@@ -1,0 +1,157 @@
+{
+  "scenario_id": "complexity_L4_C",
+  "seed": 6402,
+  "map_size": [
+    960,
+    640
+  ],
+  "objectives": [
+    "defeat_enemies",
+    "heal_villagers",
+    "destroy_obstacles",
+    "interact_cages",
+    "rescue_villagers"
+  ],
+  "agents": [
+    {
+      "id": "warrior",
+      "role": "warrior",
+      "position": [
+        150,
+        260
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0
+    },
+    {
+      "id": "archer",
+      "role": "archer",
+      "position": [
+        130,
+        340
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0
+    },
+    {
+      "id": "cleric",
+      "role": "cleric",
+      "position": [
+        150,
+        420
+      ],
+      "energy": 20.0,
+      "energy_regen": 3.0,
+      "mana": 12.0,
+      "mana_regen": 1.0
+    }
+  ],
+  "enemies": [
+    {
+      "id": "guard",
+      "size": "medium",
+      "position": [
+        650,
+        260
+      ]
+    },
+    {
+      "id": "enemy_02",
+      "size": "small",
+      "position": [
+        700,
+        460
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "injured",
+      "state": "injured",
+      "position": [
+        380,
+        450
+      ],
+      "hp": 52
+    },
+    {
+      "id": "trapped",
+      "state": "trapped",
+      "position": [
+        500,
+        370
+      ],
+      "hp": 28,
+      "rescue_min_hp": 52,
+      "blocked_by": "rubble"
+    },
+    {
+      "id": "caged",
+      "state": "caged",
+      "position": [
+        640,
+        220
+      ],
+      "hp": 28,
+      "rescue_min_hp": 52,
+      "cage_id": "cage_01"
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "rubble",
+      "position": [
+        470,
+        370
+      ],
+      "hp": 54,
+      "max_hp": 54,
+      "destructible": true,
+      "objective_relevant": true,
+      "blocks": "trapped"
+    }
+  ],
+  "cages": [
+    {
+      "id": "cage_01",
+      "position": [
+        640,
+        220
+      ],
+      "locked": true,
+      "villager_id": "caged",
+      "objective_relevant": true,
+      "guard_id": "guard",
+      "requires_key": true,
+      "break_hp": 110
+    }
+  ],
+  "events": [],
+  "experiment": {
+    "noise_level": 0.0,
+    "contradiction_level": 0.0,
+    "reference_best_cost": null,
+    "perturbations": []
+  },
+  "benchmark": {
+    "variant": "L4-C",
+    "scenario": "L4",
+    "level": 4,
+    "category": "complexity",
+    "title": "Restrito",
+    "conditions": "dependencias e escassez de recursos",
+    "metric": "time_needed",
+    "timeout": 60.0
+  },
+  "chests": [
+    {
+      "id": "chest_cage_01",
+      "position": [
+        820,
+        420
+      ],
+      "cage_id": "cage_01",
+      "guard_id": "enemy_02"
+    }
+  ]
+}
