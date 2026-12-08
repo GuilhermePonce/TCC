@@ -121,7 +121,7 @@ São 5 configurações × 35 cenários × 10 repetições = **1.750 execuções*
 
 # Autor
 
-**Guilherme Ponce Alves Ofeiche** · [GitHub](https://github.com/GuilhermePonce)<br/>
+**Guilherme Ponce Alves Ofeiche** 
 Orientador: **Prof. Augusto Cesar Espíndola Baffa**<br/>
 Departamento de Informática · PUC-Rio
 
